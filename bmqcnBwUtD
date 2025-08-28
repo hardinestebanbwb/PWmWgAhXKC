@@ -1,0 +1,14 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+def is_odd(number):
+    return number % 2 != 0
+
+random_number = generate_random_number()
+
+if is_odd(random_number):
+    print(f"The random number {random_number} is odd.")
+else:
+    print(f"The random number {random_number} is even.")
